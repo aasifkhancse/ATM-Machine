@@ -55,13 +55,13 @@ Linux / macOS:
 ./ATM
 ```
 💻 ATM Operations
-
+```
 Option| Operation
 1| Deposit Amount
 2| Withdraw Amount
 3| Check Balance
 4| Mini Statement
-
+```
 🎯 Learning Objectives
 
 - Understand Object-Oriented Programming in C++.
