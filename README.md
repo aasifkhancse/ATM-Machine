@@ -72,7 +72,7 @@ Option| Operation
 
 👨‍💻 Author
 
-Aasif Khan
+Aasif Khan 
 
 GitHub: ``` https://github.com/aasifkhancse ```
 
